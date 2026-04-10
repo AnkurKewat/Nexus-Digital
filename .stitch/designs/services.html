@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Services | Nexus Digital</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "error": "#ff6e84",
+                    "surface-bright": "#1f2b49",
+                    "tertiary-dim": "#eb7bba",
+                    "surface-variant": "#192540",
+                    "outline-variant": "#40485d",
+                    "primary-dim": "#645efb",
+                    "on-secondary": "#2b0065",
+                    "on-error": "#490013",
+                    "on-secondary-fixed": "#430097",
+                    "on-secondary-fixed-variant": "#6514d6",
+                    "primary": "#a7a5ff",
+                    "surface-container-highest": "#192540",
+                    "on-primary-fixed": "#000000",
+                    "tertiary-fixed-dim": "#ee7ebc",
+                    "on-primary-container": "#14007e",
+                    "inverse-primary": "#4e45e4",
+                    "secondary-fixed": "#dcc9ff",
+                    "on-surface-variant": "#a3aac4",
+                    "on-tertiary": "#6c0f4d",
+                    "on-tertiary-fixed": "#360024",
+                    "error-dim": "#d73357",
+                    "on-primary-fixed-variant": "#1a0099",
+                    "secondary-dim": "#8a4cfc",
+                    "primary-fixed-dim": "#8885ff",
+                    "outline": "#6d758c",
+                    "surface-container": "#0f1930",
+                    "surface-container-lowest": "#000000",
+                    "tertiary-container": "#fa88c8",
+                    "secondary": "#af88ff",
+                    "surface-dim": "#060e20",
+                    "error-container": "#a70138",
+                    "background": "#060e20",
+                    "surface-container-high": "#141f38",
+                    "on-surface": "#dee5ff",
+                    "surface-tint": "#a7a5ff",
+                    "inverse-surface": "#faf8ff",
+                    "tertiary": "#ff9dd1",
+                    "on-tertiary-fixed-variant": "#6d104e",
+                    "on-tertiary-container": "#5e0042",
+                    "inverse-on-surface": "#4d556b",
+                    "on-secondary-container": "#e1d0ff",
+                    "secondary-container": "#6001d1",
+                    "on-error-container": "#ffb2b9",
+                    "surface-container-low": "#091328",
+                    "on-background": "#dee5ff",
+                    "surface": "#060e20",
+                    "primary-container": "#9795ff",
+                    "secondary-fixed-dim": "#d0b8ff",
+                    "primary-fixed": "#9795ff",
+                    "tertiary-fixed": "#fd8bca",
+                    "on-primary": "#1c00a0"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "1rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #060e20;
+            color: #dee5ff;
+            font-family: 'Inter', sans-serif;
+        }
+        .nexus-glow {
+            background: radial-gradient(circle at center, rgba(100, 94, 251, 0.15) 0%, rgba(6, 14, 32, 0) 70%);
+        }
+        .primary-gradient {
+            background: linear-gradient(135deg, #a7a5ff 0%, #af88ff 100%);
+        }
+        .ghost-border {
+            outline: 1px solid rgba(64, 72, 93, 0.15);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="flex flex-col min-h-screen">
+<!-- TopAppBar -->
+<nav class="fixed top-0 w-full z-50 bg-slate-950/60 backdrop-blur-xl flex justify-between items-center px-8 py-4 max-w-full mx-auto">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-indigo-500" data-icon="blur_on">blur_on</span>
+<span class="text-2xl font-bold tracking-tighter text-slate-50 dark:text-slate-50 font-headline">Nexus</span>
+</div>
+<div class="hidden md:flex items-center space-x-8 font-body text-lg">
+<a class="text-slate-400 hover:text-slate-100 transition-colors" href="#">Home</a>
+<a class="text-indigo-400 font-semibold border-b-2 border-indigo-500 pb-1" href="#">Services</a>
+<a class="text-slate-400 hover:text-slate-100 transition-colors" href="#">Portfolio</a>
+<a class="text-slate-400 hover:text-slate-100 transition-colors" href="#">Contact</a>
+</div>
+<div>
+<button class="primary-gradient text-on-primary font-semibold px-6 py-2.5 rounded-xl transition-all duration-300 hover:shadow-[0_0_20px_rgba(167,165,255,0.4)] hover:scale-[1.02]">
+                Book a Call
+            </button>
+</div>
+</nav>
+<main class="flex-grow pt-32">
+<!-- Hero Section -->
+<section class="relative px-8 pb-24 text-center overflow-hidden">
+<div class="absolute inset-0 nexus-glow -z-10 scale-150 transform"></div>
+<div class="max-w-4xl mx-auto">
+<span class="font-label uppercase tracking-widest text-primary mb-4 block">Our Capabilities</span>
+<h1 class="font-headline text-6xl md:text-7xl font-extrabold tracking-tighter text-on-surface mb-6">
+                    Services &amp; Capabilities
+                </h1>
+<p class="font-body text-xl md:text-2xl text-on-surface-variant leading-relaxed max-w-2xl mx-auto">
+                    We provide the technical and creative backbone for the world’s most ambitious startups.
+                </p>
+</div>
+</section>
+<!-- Services Grid -->
+<section class="px-8 pb-32 max-w-7xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- UI/UX Design -->
+<div class="bg-surface-variant/60 backdrop-blur-xl p-10 rounded-xl ghost-border transition-all duration-300 hover:bg-surface-variant/80 hover:scale-[1.01] flex flex-col items-start gap-6">
+<div class="w-14 h-14 rounded-xl primary-gradient flex items-center justify-center shadow-lg">
+<span class="material-symbols-outlined text-on-primary text-3xl" data-icon="palette">palette</span>
+</div>
+<div>
+<h3 class="font-headline text-2xl font-bold mb-3">UI/UX Design</h3>
+<p class="font-body text-on-surface-variant leading-relaxed">High-fidelity interfaces crafted for conversion and seamless user journeys. We bridge the gap between aesthetics and function.</p>
+</div>
+</div>
+<!-- AI Automation -->
+<div class="bg-surface-variant/60 backdrop-blur-xl p-10 rounded-xl ghost-border transition-all duration-300 hover:bg-surface-variant/80 hover:scale-[1.01] flex flex-col items-start gap-6">
+<div class="w-14 h-14 rounded-xl primary-gradient flex items-center justify-center shadow-lg">
+<span class="material-symbols-outlined text-on-primary text-3xl" data-icon="smart_toy">smart_toy</span>
+</div>
+<div>
+<h3 class="font-headline text-2xl font-bold mb-3">AI Automation</h3>
+<p class="font-body text-on-surface-variant leading-relaxed">Custom LLM integrations and automated workflows that scale your operations without increasing your headcount.</p>
+</div>
+</div>
+<!-- Web Development -->
+<div class="bg-surface-variant/60 backdrop-blur-xl p-10 rounded-xl ghost-border transition-all duration-300 hover:bg-surface-variant/80 hover:scale-[1.01] flex flex-col items-start gap-6">
+<div class="w-14 h-14 rounded-xl primary-gradient flex items-center justify-center shadow-lg">
+<span class="material-symbols-outlined text-on-primary text-3xl" data-icon="code">code</span>
+</div>
+<div>
+<h3 class="font-headline text-2xl font-bold mb-3">Web Development</h3>
+<p class="font-body text-on-surface-variant leading-relaxed">Modern, responsive architectures built with React, Next.js, and headless backends for maximum speed and SEO.</p>
+</div>
+</div>
+<!-- Branding & Identity -->
+<div class="bg-surface-variant/60 backdrop-blur-xl p-10 rounded-xl ghost-border transition-all duration-300 hover:bg-surface-variant/80 hover:scale-[1.01] flex flex-col items-start gap-6">
+<div class="w-14 h-14 rounded-xl primary-gradient flex items-center justify-center shadow-lg">
+<span class="material-symbols-outlined text-on-primary text-3xl" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<div>
+<h3 class="font-headline text-2xl font-bold mb-3">Branding &amp; Identity</h3>
+<p class="font-body text-on-surface-variant leading-relaxed">Beyond logos—we build visual languages and systems that help your brand stand out in a crowded digital landscape.</p>
+</div>
+</div>
+<!-- Growth Strategy -->
+<div class="bg-surface-variant/60 backdrop-blur-xl p-10 rounded-xl ghost-border transition-all duration-300 hover:bg-surface-variant/80 hover:scale-[1.01] flex flex-col items-start gap-6">
+<div class="w-14 h-14 rounded-xl primary-gradient flex items-center justify-center shadow-lg">
+<span class="material-symbols-outlined text-on-primary text-3xl" data-icon="trending_up">trending_up</span>
+</div>
+<div>
+<h3 class="font-headline text-2xl font-bold mb-3">Growth Strategy</h3>
+<p class="font-body text-on-surface-variant leading-relaxed">Data-driven roadmaps designed to identify bottlenecks and unlock exponential user acquisition and retention.</p>
+</div>
+</div>
+<!-- Maintenance & Cloud -->
+<div class="bg-surface-variant/60 backdrop-blur-xl p-10 rounded-xl ghost-border transition-all duration-300 hover:bg-surface-variant/80 hover:scale-[1.01] flex flex-col items-start gap-6">
+<div class="w-14 h-14 rounded-xl primary-gradient flex items-center justify-center shadow-lg">
+<span class="material-symbols-outlined text-on-primary text-3xl" data-icon="cloud_done">cloud_done</span>
+</div>
+<div>
+<h3 class="font-headline text-2xl font-bold mb-3">Maintenance &amp; Cloud</h3>
+<p class="font-body text-on-surface-variant leading-relaxed">Scalable infrastructure management and 24/7 monitoring to ensure your product is always high-performing.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Workflow Section -->
+<section class="bg-surface-container-low py-32">
+<div class="max-w-4xl mx-auto px-8">
+<div class="text-center mb-20">
+<span class="font-label uppercase tracking-widest text-primary mb-4 block">The Methodology</span>
+<h2 class="font-headline text-4xl md:text-5xl font-bold tracking-tight">The Nexus Process</h2>
+</div>
+<div class="space-y-12 relative before:absolute before:left-8 before:top-0 before:h-full md:before:left-1/2 before:w-[2px] before:bg-surface-container-highest">
+<!-- Step 1 -->
+<div class="relative flex flex-col md:flex-row items-center gap-8 group">
+<div class="z-10 w-16 h-16 rounded-full bg-surface-container-high ghost-border flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform">
+<span class="text-primary font-bold text-xl">01</span>
+</div>
+<div class="bg-surface-container-high p-8 rounded-xl w-full">
+<h4 class="font-headline text-xl font-bold mb-2">Discovery</h4>
+<p class="font-body text-on-surface-variant">We deep-dive into your business goals, user needs, and market gaps to form a rock-solid strategic foundation.</p>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="relative flex flex-col md:flex-row items-center gap-8 group">
+<div class="z-10 w-16 h-16 rounded-full bg-surface-container-high ghost-border flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform">
+<span class="text-primary font-bold text-xl">02</span>
+</div>
+<div class="bg-surface-container-high p-8 rounded-xl w-full">
+<h4 class="font-headline text-xl font-bold mb-2">Design</h4>
+<p class="font-body text-on-surface-variant">Translating insights into high-end aesthetics. We iterate rapidly on prototypes to find the perfect user experience.</p>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="relative flex flex-col md:flex-row items-center gap-8 group">
+<div class="z-10 w-16 h-16 rounded-full bg-surface-container-high ghost-border flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform">
+<span class="text-primary font-bold text-xl">03</span>
+</div>
+<div class="bg-surface-container-high p-8 rounded-xl w-full">
+<h4 class="font-headline text-xl font-bold mb-2">Build</h4>
+<p class="font-body text-on-surface-variant">Clean, performant code that turns designs into functional reality, ensuring scalability and security from day one.</p>
+</div>
+</div>
+<!-- Step 4 -->
+<div class="relative flex flex-col md:flex-row items-center gap-8 group">
+<div class="z-10 w-16 h-16 rounded-full bg-surface-container-high ghost-border flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform">
+<span class="text-primary font-bold text-xl">04</span>
+</div>
+<div class="bg-surface-container-high p-8 rounded-xl w-full">
+<h4 class="font-headline text-xl font-bold mb-2">Optimize</h4>
+<p class="font-body text-on-surface-variant">Launch is just the beginning. We monitor, test, and refine your product to drive continuous growth and performance.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="relative py-32 px-8 overflow-hidden">
+<div class="absolute inset-0 nexus-glow -z-10 opacity-50"></div>
+<div class="max-w-5xl mx-auto bg-surface-container-high rounded-[2rem] p-16 text-center shadow-2xl">
+<h2 class="font-headline text-5xl md:text-6xl font-extrabold tracking-tight mb-8">Ready to scale?</h2>
+<p class="font-body text-xl text-on-surface-variant mb-12 max-w-xl mx-auto">
+                    Partner with Nexus Digital and build the future of your industry with the world's leading engineers and designers.
+                </p>
+<button class="primary-gradient text-on-primary font-bold text-lg px-10 py-5 rounded-xl shadow-lg transition-all duration-300 hover:shadow-primary/40 hover:scale-[1.05]">
+                    Schedule Strategy Session
+                </button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-950 w-full py-16 px-8 mt-auto border-t border-slate-900">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:flex lg:justify-between items-end w-full max-w-7xl mx-auto">
+<div class="mb-12 lg:mb-0">
+<div class="flex items-center gap-2 mb-6">
+<span class="material-symbols-outlined text-indigo-500" data-icon="blur_on">blur_on</span>
+<span class="text-xl font-bold text-slate-200 font-headline">Nexus</span>
+</div>
+<p class="font-body text-lg text-slate-400 max-w-sm leading-[1.6]">
+                    Architecture through intuition. We build digital ecosystems that resonate with human potential.
+                </p>
+</div>
+<div class="flex flex-wrap gap-12 lg:gap-24">
+<div class="flex flex-col gap-4">
+<span class="font-label uppercase tracking-[0.05em] text-slate-500 text-sm">Capabilities</span>
+<a class="text-slate-500 hover:text-indigo-300 transition-all font-body" href="#">Services</a>
+<a class="text-slate-500 hover:text-indigo-300 transition-all font-body" href="#">Portfolio</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-label uppercase tracking-[0.05em] text-slate-500 text-sm">Nexus</span>
+<a class="text-slate-500 hover:text-indigo-300 transition-all font-body" href="#">Approach</a>
+<a class="text-slate-500 hover:text-indigo-300 transition-all font-body" href="#">Contact</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-label uppercase tracking-[0.05em] text-slate-500 text-sm">Legal</span>
+<a class="text-slate-500 hover:text-indigo-300 transition-all font-body" href="#">Privacy</a>
+<a class="text-slate-500 hover:text-indigo-300 transition-all font-body" href="#">Terms</a>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto mt-16 pt-8 border-t border-slate-900/50 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-slate-500 font-body">© 2024 Nexus Digital. Architecture through intuition.</p>
+<div class="flex gap-6">
+<a class="text-slate-500 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined" data-icon="share">share</span></a>
+<a class="text-slate-500 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined" data-icon="mail">mail</span></a>
+</div>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-nexus-surface text-nexus-on-surface font-body selection:bg-nexus-accent/30 selection:text-white antialiased;
+    margin: 0;
+    min-height: 100vh;
+    overflow-wrap: break-word;
+    word-break: break-word;
+    background-color: #050505;
+    color: #ffffff;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display tracking-tight uppercase text-white;
+  }
+}
+
+@layer utilities {
+}
+
+@layer components {
+  .glass-pane {
+    /* Premium Light Lift */
+    @apply bg-white border border-nexus-outline rounded-nexus-xl shadow-sm;
+  }
+
+  .heavy-glass {
+    @apply bg-nexus-surface-high/80 backdrop-blur-nexus border border-nexus-surface-high rounded-nexus-xl shadow-xl;
+  }
+
+  .nexus-button-primary {
+    @apply bg-nexus-accent text-white px-8 py-4 rounded-nexus-xl font-bold transition-all active:scale-95 hover:brightness-110 shadow-lg shadow-nexus-accent/20;
+  }
+
+  .nexus-button-secondary {
+    @apply border border-nexus-outline px-8 py-4 rounded-nexus-xl font-bold text-nexus-on-surface hover:bg-nexus-surface-high transition-all active:scale-95;
+  }
+}

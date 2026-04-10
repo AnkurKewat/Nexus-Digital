@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Nexus Digital | The Nexus Story</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+                  "surface-tint": "#a7a5ff",
+                  "secondary-dim": "#8a4cfc",
+                  "on-error": "#490013",
+                  "surface-container-low": "#091328",
+                  "on-tertiary-container": "#5e0042",
+                  "on-secondary": "#2b0065",
+                  "on-tertiary": "#6c0f4d",
+                  "on-secondary-container": "#e1d0ff",
+                  "tertiary-fixed-dim": "#ee7ebc",
+                  "surface-container": "#0f1930",
+                  "surface-variant": "#192540",
+                  "on-secondary-fixed": "#430097",
+                  "on-background": "#dee5ff",
+                  "surface": "#060e20",
+                  "primary-dim": "#645efb",
+                  "secondary-fixed": "#dcc9ff",
+                  "error-container": "#a70138",
+                  "inverse-surface": "#faf8ff",
+                  "primary-container": "#9795ff",
+                  "on-tertiary-fixed-variant": "#6d104e",
+                  "background": "#060e20",
+                  "on-secondary-fixed-variant": "#6514d6",
+                  "inverse-on-surface": "#4d556b",
+                  "outline-variant": "#40485d",
+                  "surface-dim": "#060e20",
+                  "tertiary": "#ff9dd1",
+                  "error": "#ff6e84",
+                  "on-tertiary-fixed": "#360024",
+                  "surface-container-lowest": "#000000",
+                  "surface-container-highest": "#192540",
+                  "on-primary-fixed-variant": "#1a0099",
+                  "surface-container-high": "#141f38",
+                  "secondary": "#af88ff",
+                  "primary-fixed": "#9795ff",
+                  "on-primary-container": "#14007e",
+                  "tertiary-dim": "#eb7bba",
+                  "on-primary": "#1c00a0",
+                  "inverse-primary": "#4e45e4",
+                  "error-dim": "#d73357",
+                  "primary": "#a7a5ff",
+                  "primary-fixed-dim": "#8885ff",
+                  "tertiary-fixed": "#fd8bca",
+                  "secondary-container": "#6001d1",
+                  "surface-bright": "#1f2b49",
+                  "on-surface-variant": "#a3aac4",
+                  "on-surface": "#dee5ff",
+                  "on-primary-fixed": "#000000",
+                  "tertiary-container": "#fa88c8",
+                  "on-error-container": "#ffb2b9",
+                  "secondary-fixed-dim": "#d0b8ff",
+                  "outline": "#6d758c"
+          },
+          "borderRadius": {
+                  "DEFAULT": "0.25rem",
+                  "lg": "0.5rem",
+                  "xl": "0.75rem",
+                  "2xl": "1rem",
+                  "full": "9999px"
+          },
+          "fontFamily": {
+                  "headline": ["Manrope"],
+                  "body": ["Inter"],
+                  "label": ["Inter"]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    body { font-family: 'Inter', sans-serif; background-color: #060e20; color: #dee5ff; }
+    .headline-font { font-family: 'Manrope', sans-serif; }
+    .glass-effect { backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+    .primary-gradient { background: linear-gradient(135deg, #a7a5ff 0%, #af88ff 100%); }
+    .text-gradient { background: linear-gradient(135deg, #a7a5ff 0%, #af88ff 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar predicted from JSON -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-8 py-4 max-w-none bg-[#060e20]/60 backdrop-blur-xl shadow-[0px_40px_60px_-15px_rgba(6,14,32,0.06)]">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-indigo-500 dark:text-indigo-400 text-2xl">bubble_chart</span>
+<span class="text-xl font-black tracking-tighter text-slate-50 dark:text-white uppercase headline-font">Nexus Digital</span>
+</div>
+<nav class="hidden md:flex items-center space-x-8">
+<a class="text-slate-400 font-medium hover:text-indigo-300 transition-colors duration-300" href="#">Projects</a>
+<a class="text-indigo-400 font-bold hover:text-indigo-300 transition-colors duration-300" href="#">About</a>
+<a class="text-slate-400 font-medium hover:text-indigo-300 transition-colors duration-300" href="#">Services</a>
+<a class="text-slate-400 font-medium hover:text-indigo-300 transition-colors duration-300" href="#">Contact</a>
+</nav>
+<div class="flex items-center gap-6">
+<button class="text-slate-400 font-medium hover:text-indigo-300 transition-colors duration-300 text-sm tracking-widest uppercase">Work</button>
+<div class="md:hidden">
+<span class="material-symbols-outlined text-white">menu</span>
+</div>
+</div>
+</header>
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="relative px-8 lg:px-24 py-24 md:py-40 overflow-hidden">
+<!-- Nexus Glow Decorative Element -->
+<div class="absolute top-0 right-0 w-[600px] h-[600px] bg-primary-dim opacity-20 blur-[120px] rounded-full -translate-y-1/2 translate-x-1/4 -z-10"></div>
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
+<div class="md:col-span-8 lg:col-span-7">
+<label class="text-sm font-bold tracking-[0.2em] text-primary uppercase mb-6 block">Our Identity</label>
+<h1 class="headline-font text-5xl md:text-7xl font-extrabold tracking-tighter text-on-surface mb-8 leading-[1.1]">
+            The Nexus Story
+          </h1>
+<p class="text-body-lg text-lg md:text-xl text-on-surface-variant leading-relaxed max-w-2xl">
+            We are a collective of designers, engineers, and AI specialists dedicated to building the next generation of digital products.
+          </p>
+</div>
+<div class="md:col-span-4 lg:col-span-5 relative mt-12 md:mt-0">
+<div class="aspect-[4/5] rounded-2xl overflow-hidden shadow-2xl">
+<img alt="Digital Studio Workspace" class="w-full h-full object-cover" data-alt="Modern high-tech workspace with multiple glowing monitors showing code and architectural design patterns in a moody blue setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_XVUQtu_AUwmL5P5W80kXcSlRlb0AhRegv07zO5GWvk_JdhCfYUK4eLBcQJ50D24rgCxzqO4_pziuiBgFTDE5Q7w16NJ-AA5ijK0X-CIP6DhcdTv-EpK2yR3OL71vG3LjGynXYAfl9asQGuuTQYGyoD1jJRdnlnVODmRLn5m8XWnetROHCluw7u8cLbMy1r-p6fLTZcepXQdUo_oXMLrEnaSU7jdhFsr6ITYA6ohUjDIVjBVetsSpFC1rdB6LE-OalVSXvN7gGA"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Mission Statement -->
+<section class="px-8 lg:px-24 py-24">
+<div class="max-w-4xl mx-auto">
+<div class="glass-effect bg-white/5 rounded-2xl p-12 md:p-24 text-center relative overflow-hidden">
+<div class="absolute inset-0 primary-gradient opacity-5 pointer-events-none"></div>
+<h2 class="headline-font text-4xl md:text-5xl font-bold text-on-surface leading-tight">
+            Our mission is to bridge the gap between human intuition and technical <span class="text-gradient">Vision</span> precision.
+          </h2>
+</div>
+</div>
+</section>
+<!-- Company Values -->
+<section class="px-8 lg:px-24 py-32 bg-surface-container-low">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-baseline mb-20 gap-6">
+<h2 class="headline-font text-4xl font-bold text-on-surface">The Pillars of Nexus</h2>
+<p class="text-on-surface-variant max-w-md">Defined by a relentless pursuit of excellence and a culture of radical innovation.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="p-10 rounded-2xl bg-surface transition-transform duration-300 hover:-translate-y-2">
+<div class="w-14 h-14 rounded-xl primary-gradient flex items-center justify-center mb-8 shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined text-white text-3xl">precision_manufacturing</span>
+</div>
+<h3 class="headline-font text-2xl font-bold text-on-surface mb-4">Precision</h3>
+<p class="text-on-surface-variant leading-relaxed">
+              Every pixel, every line of code, and every interaction is crafted with surgical accuracy and intentionality.
+            </p>
+</div>
+<div class="p-10 rounded-2xl bg-surface transition-transform duration-300 hover:-translate-y-2">
+<div class="w-14 h-14 rounded-xl primary-gradient flex items-center justify-center mb-8 shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined text-white text-3xl">lightbulb</span>
+</div>
+<h3 class="headline-font text-2xl font-bold text-on-surface mb-4">Innovation</h3>
+<p class="text-on-surface-variant leading-relaxed">
+              We don't follow trends; we define them by merging emerging technologies with human-centric design thinking.
+            </p>
+</div>
+<div class="p-10 rounded-2xl bg-surface transition-transform duration-300 hover:-translate-y-2">
+<div class="w-14 h-14 rounded-xl primary-gradient flex items-center justify-center mb-8 shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined text-white text-3xl">verified_user</span>
+</div>
+<h3 class="headline-font text-2xl font-bold text-on-surface mb-4">Integrity</h3>
+<p class="text-on-surface-variant leading-relaxed">
+              Transparency is our baseline. We build lasting partnerships through honest communication and ethical data practices.
+            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Stats Section -->
+<section class="px-8 lg:px-24 py-20 bg-surface">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-center md:text-left">
+<div>
+<div class="headline-font text-6xl font-black text-gradient mb-2">50+</div>
+<div class="text-sm font-bold tracking-[0.2em] uppercase text-on-surface-variant">Products Launched</div>
+</div>
+<div>
+<div class="headline-font text-6xl font-black text-gradient mb-2">12+</div>
+<div class="text-sm font-bold tracking-[0.2em] uppercase text-on-surface-variant">Global Awards</div>
+</div>
+<div>
+<div class="headline-font text-6xl font-black text-gradient mb-2">$100M+</div>
+<div class="text-sm font-bold tracking-[0.2em] uppercase text-on-surface-variant">Client Valuation</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Team Members Grid -->
+<section class="px-8 lg:px-24 py-32 bg-surface">
+<div class="max-w-7xl mx-auto">
+<h2 class="headline-font text-4xl font-bold text-on-surface mb-16 text-center md:text-left">The Curators</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Member 1 -->
+<div class="group relative aspect-[3/4] rounded-2xl overflow-hidden bg-surface-container-highest">
+<img alt="Alexander Chen" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Professional portrait of a man with spectacles in a sleek studio environment with deep blue lighting highlights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8jys7HfloD7P6Ry2nSJU5Sd1VEFU18a21ijXBNoOOL5jeYuLJQ4T1LDd94Lo2PGd8K1q6I_3qHkenn4R-WoilAfST2aVw3PiKIuBkcN8N-p3399Bt9xdg5LFdc42lMhuMuLuHJECEhB0ClY8heVYSwcm67g-INdnzDTM_gaTsR6NOtf1iQ-EZ_Pfu-t7pqw3ypEyowZV_3B-mHgLBxKPWeVR9_ucJtxWsJ6XBnfuHiMELJdeWp960KvFuVfoZ-28HgR3Ud2OdKA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/40 to-transparent"></div>
+<div class="absolute bottom-0 left-0 right-0 p-6 glass-effect bg-surface-container-highest/60">
+<h4 class="headline-font text-xl font-bold text-white">Alexander Chen</h4>
+<p class="text-primary text-sm font-semibold mb-2">Founder &amp; CEO</p>
+<p class="text-on-surface-variant text-xs leading-relaxed opacity-0 group-hover:opacity-100 transition-opacity duration-300">Architecting digital futures for over a decade.</p>
+</div>
+</div>
+<!-- Member 2 -->
+<div class="group relative aspect-[3/4] rounded-2xl overflow-hidden bg-surface-container-highest">
+<img alt="Elena Vance" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Close-up of a smiling woman with sharp professional features, shot in an editorial style with soft backlighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBY67kdXy1Uknv-KMhNxwTl5XY_FPDLwru-ZU31zMQPXv7MeKquYg4eE9bvpFP_Uy8NXGldoFnUfRQA6pNw0P1PbsFbnzMrjflSaFPdoxUa22laO4nW0B7E5CBlf2tDHzjaBU07f5XYfvAt5wLuJKC7geRr6rz2QBUJZIc12q_gqDJ6XehwQR2cPFhNIE7JwEVjUjD9cJsnnP090McCYKGiFz92J1L3xm2O3qVG028AQogZu8hnw8A50U4PxhcjL2TZ_JiMcr7O1Q"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/40 to-transparent"></div>
+<div class="absolute bottom-0 left-0 right-0 p-6 glass-effect bg-surface-container-highest/60">
+<h4 class="headline-font text-xl font-bold text-white">Elena Vance</h4>
+<p class="text-primary text-sm font-semibold mb-2">Creative Director</p>
+<p class="text-on-surface-variant text-xs leading-relaxed opacity-0 group-hover:opacity-100 transition-opacity duration-300">Bridging the gap between aesthetics and function.</p>
+</div>
+</div>
+<!-- Member 3 -->
+<div class="group relative aspect-[3/4] rounded-2xl overflow-hidden bg-surface-container-highest">
+<img alt="Marcus Thorne" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Portrait of a male engineer in a dark grey turtleneck with a clean minimalist background and dramatic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNlGFzK3_JS0qpS1eD4xcP3aUPlUCvNlG7ILH2tffad0tFpXPoVkD8vrPvvcjObM4hstLKH6RMiYaG1ykTz5Doa58z3_y_3y_NJO6M5RRlcRSD0o3NExIPUk33PemLLQphbafezPkDAcRSZ-9BH3PmQ3_g_6EdAWKCSPfF3wdSa8j5vUZBN7711K_i2OYtcHYSeqe8N5bBT0zBu85rVwXr8_tdqg8ZsDHgZ7gcofFfLnQ2QaUyGt9kW4c-q5eIPxaH5Q9p6bhaLw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/40 to-transparent"></div>
+<div class="absolute bottom-0 left-0 right-0 p-6 glass-effect bg-surface-container-highest/60">
+<h4 class="headline-font text-xl font-bold text-white">Marcus Thorne</h4>
+<p class="text-primary text-sm font-semibold mb-2">CTO</p>
+<p class="text-on-surface-variant text-xs leading-relaxed opacity-0 group-hover:opacity-100 transition-opacity duration-300">Turning complex code into seamless experiences.</p>
+</div>
+</div>
+<!-- Member 4 -->
+<div class="group relative aspect-[3/4] rounded-2xl overflow-hidden bg-surface-container-highest">
+<img alt="Sienna Kim" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Confident woman looking towards the camera in a modern tech office setting with blurred digital interfaces in the background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIP0LRGxIQOnVO80tSgRL6uBPjCU8ByW6iYZmvZ1_8pqHXOk-jsftB4JRHQclqEmq2oCm-GTtY1cuHtTTaSB4AkOiZ15U62XlvGwGhvisYOxzKJORmYnkPxfke0JxjYEbjopIA0B9VY8WqFQtBiq323T16COU07b-04KESACuAXikFf0r0zWiVW04hwRK7xmyNwY_0VZoa7vRGlBbBOyNGGys2CP2yi_1nNnmHiQ5eobiakujSPluaFtChZB3oD9v3y3Qx_AV7BQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/40 to-transparent"></div>
+<div class="absolute bottom-0 left-0 right-0 p-6 glass-effect bg-surface-container-highest/60">
+<h4 class="headline-font text-xl font-bold text-white">Sienna Kim</h4>
+<p class="text-primary text-sm font-semibold mb-2">Head of AI</p>
+<p class="text-on-surface-variant text-xs leading-relaxed opacity-0 group-hover:opacity-100 transition-opacity duration-300">Pioneering the next wave of neural interactions.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Banner -->
+<section class="px-8 lg:px-24 py-12">
+<div class="max-w-7xl mx-auto rounded-2xl overflow-hidden primary-gradient p-12 md:p-24 relative shadow-2xl">
+<div class="absolute top-0 right-0 p-12 opacity-10">
+<span class="material-symbols-outlined text-[200px]" style="font-variation-settings: 'FILL' 1;">bubble_chart</span>
+</div>
+<div class="relative z-10 text-center md:text-left flex flex-col md:flex-row items-center justify-between gap-12">
+<div>
+<h2 class="headline-font text-4xl md:text-6xl font-extrabold text-white mb-4 tracking-tighter">Join the revolution</h2>
+<p class="text-white/80 text-lg max-w-xl">We're always looking for ambitious minds to join our collective. Let's build what's next, together.</p>
+</div>
+<button class="bg-white text-indigo-600 px-12 py-5 rounded-2xl headline-font font-bold text-lg shadow-xl hover:scale-105 active:scale-95 transition-all duration-300">
+            Work with us
+          </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer predicted from JSON -->
+<footer class="bg-[#091328] dark:bg-[#091328] w-full p-12 lg:p-24 mt-24">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-12 max-w-7xl mx-auto px-8 w-full">
+<div class="col-span-2 md:col-span-1">
+<div class="text-lg font-bold text-white mb-6 headline-font">Nexus Digital</div>
+<p class="text-slate-500 text-sm leading-relaxed mb-8 Inter">Leading the digital vanguard through precision and radical innovation.</p>
+</div>
+<div>
+<h5 class="text-white text-xs font-bold tracking-widest uppercase mb-6 Inter">Navigation</h5>
+<ul class="space-y-4">
+<li><a class="text-slate-500 hover:text-indigo-400 transition-all duration-300 text-sm Inter" href="#">Projects</a></li>
+<li><a class="text-white transition-all duration-300 text-sm Inter" href="#">About</a></li>
+<li><a class="text-slate-500 hover:text-indigo-400 transition-all duration-300 text-sm Inter" href="#">Services</a></li>
+<li><a class="text-slate-500 hover:text-indigo-400 transition-all duration-300 text-sm Inter" href="#">Contact</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-white text-xs font-bold tracking-widest uppercase mb-6 Inter">Focus</h5>
+<ul class="space-y-4">
+<li><a class="text-slate-500 hover:text-indigo-400 transition-all duration-300 text-sm Inter" href="#">UI/UX</a></li>
+<li><a class="text-slate-500 hover:text-indigo-400 transition-all duration-300 text-sm Inter" href="#">Web Dev</a></li>
+<li><a class="text-slate-500 hover:text-indigo-400 transition-all duration-300 text-sm Inter" href="#">AI</a></li>
+<li><a class="text-slate-500 hover:text-indigo-400 transition-all duration-300 text-sm Inter" href="#">Strategy</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-white text-xs font-bold tracking-widest uppercase mb-6 Inter">Legal</h5>
+<ul class="space-y-4">
+<li><a class="text-slate-500 hover:text-indigo-400 transition-all duration-300 text-sm Inter" href="#">Privacy</a></li>
+<li><a class="text-slate-500 hover:text-indigo-400 transition-all duration-300 text-sm Inter" href="#">Terms</a></li>
+<li><a class="text-slate-500 hover:text-indigo-400 transition-all duration-300 text-sm Inter" href="#">Cookies</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 mt-20 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4">
+<div class="text-slate-500 text-xs Inter">© 2024 Nexus Digital. Built for the future.</div>
+<div class="flex gap-6">
+<span class="material-symbols-outlined text-slate-500 hover:text-indigo-400 cursor-pointer">public</span>
+<span class="material-symbols-outlined text-slate-500 hover:text-indigo-400 cursor-pointer">potted_plant</span>
+<span class="material-symbols-outlined text-slate-500 hover:text-indigo-400 cursor-pointer">terminal</span>
+</div>
+</div>
+</footer>
+</body></html>

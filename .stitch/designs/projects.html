@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Work | Nexus Digital</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "tertiary-fixed": "#fd8bca",
+                      "primary-fixed": "#9795ff",
+                      "primary": "#a7a5ff",
+                      "secondary-fixed-dim": "#d0b8ff",
+                      "secondary-fixed": "#dcc9ff",
+                      "on-secondary": "#2b0065",
+                      "tertiary-fixed-dim": "#ee7ebc",
+                      "surface-container-lowest": "#000000",
+                      "secondary-dim": "#8a4cfc",
+                      "surface-dim": "#060e20",
+                      "primary-container": "#9795ff",
+                      "on-secondary-fixed": "#430097",
+                      "surface-container": "#0f1930",
+                      "inverse-surface": "#faf8ff",
+                      "error-dim": "#d73357",
+                      "primary-fixed-dim": "#8885ff",
+                      "on-primary-fixed-variant": "#1a0099",
+                      "on-surface-variant": "#a3aac4",
+                      "surface-container-highest": "#192540",
+                      "outline": "#6d758c",
+                      "on-tertiary-fixed-variant": "#6d104e",
+                      "on-tertiary-container": "#5e0042",
+                      "primary-dim": "#645efb",
+                      "on-tertiary": "#6c0f4d",
+                      "background": "#060e20",
+                      "surface-container-high": "#141f38",
+                      "on-primary-container": "#14007e",
+                      "on-error": "#490013",
+                      "surface-bright": "#1f2b49",
+                      "on-background": "#dee5ff",
+                      "surface-variant": "#192540",
+                      "on-error-container": "#ffb2b9",
+                      "tertiary": "#ff9dd1",
+                      "surface": "#060e20",
+                      "on-primary": "#1c00a0",
+                      "tertiary-container": "#fa88c8",
+                      "secondary-container": "#6001d1",
+                      "on-tertiary-fixed": "#360024",
+                      "error-container": "#a70138",
+                      "on-primary-fixed": "#000000",
+                      "outline-variant": "#40485d",
+                      "on-surface": "#dee5ff",
+                      "error": "#ff6e84",
+                      "inverse-primary": "#4e45e4",
+                      "inverse-on-surface": "#4d556b",
+                      "surface-tint": "#a7a5ff",
+                      "surface-container-low": "#091328",
+                      "tertiary-dim": "#eb7bba",
+                      "secondary": "#af88ff",
+                      "on-secondary-fixed-variant": "#6514d6",
+                      "on-secondary-container": "#e1d0ff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "fontFamily": {
+                      "headline": ["Manrope"],
+                      "body": ["Inter"],
+                      "label": ["Inter"]
+              }
+            },
+          },
+        }
+      </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .nexus-glow {
+            background: radial-gradient(circle, rgba(167, 165, 255, 0.15) 0%, rgba(6, 14, 32, 0) 70%);
+        }
+        .primary-gradient-bg {
+            background: linear-gradient(135deg, #a7a5ff 0%, #af88ff 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary selection:text-on-primary">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#060e20]/60 backdrop-blur-lg shadow-[0_40px_60px_-15px_rgba(6,14,32,0.06)] tonal-transition-from-surface-to-transparent">
+<div class="flex justify-between items-center px-8 h-20 w-full max-w-[1440px] mx-auto">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-indigo-500" style="font-size: 32px;">bubble_chart</span>
+<span class="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-indigo-500 to-purple-500 font-manrope tracking-tight">Nexus Digital</span>
+</div>
+<nav class="hidden md:flex items-center gap-10 font-manrope font-bold tracking-tight uppercase text-xs">
+<a class="text-slate-400 hover:text-white transition-colors duration-300" href="#">Home</a>
+<a class="text-indigo-400 font-semibold hover:text-white transition-colors duration-300" href="#">Projects</a>
+<a class="text-slate-400 hover:text-white transition-colors duration-300" href="#">Services</a>
+<a class="text-slate-400 hover:text-white transition-colors duration-300" href="#">About</a>
+<a class="text-slate-400 hover:text-white transition-colors duration-300" href="#">Contact</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-slate-400 hover:text-white transition-all">search</button>
+<button class="md:hidden material-symbols-outlined text-on-surface">menu</button>
+</div>
+</div>
+</header>
+<main class="pt-32 pb-20 px-8 lg:px-24 max-w-[1440px] mx-auto">
+<!-- Hero Section -->
+<section class="flex flex-col md:flex-row items-start justify-between gap-12 mb-32">
+<div class="w-full md:w-1/2">
+<h1 class="font-headline text-5xl lg:text-7xl font-extrabold tracking-tight leading-none text-white">
+                    Selected <br/> Works
+                </h1>
+</div>
+<div class="w-full md:w-1/3 pt-4">
+<p class="text-on-surface-variant text-lg lg:text-xl leading-relaxed">
+                    A curated collection of digital products that define the next generation of SaaS. We bridge the gap between complex engineering and intuitive human experience.
+                </p>
+</div>
+</section>
+<!-- Project Filters -->
+<section class="mb-16">
+<div class="flex flex-wrap gap-4">
+<button class="px-6 py-3 rounded-full font-label text-sm font-semibold primary-gradient-bg text-on-primary-container shadow-lg shadow-primary/20">All</button>
+<button class="px-6 py-3 rounded-full font-label text-sm font-semibold bg-surface-variant/40 text-on-surface-variant hover:bg-surface-variant/60 backdrop-blur-md transition-all duration-300">Web Design</button>
+<button class="px-6 py-3 rounded-full font-label text-sm font-semibold bg-surface-variant/40 text-on-surface-variant hover:bg-surface-variant/60 backdrop-blur-md transition-all duration-300">SaaS Products</button>
+<button class="px-6 py-3 rounded-full font-label text-sm font-semibold bg-surface-variant/40 text-on-surface-variant hover:bg-surface-variant/60 backdrop-blur-md transition-all duration-300">AI Automation</button>
+<button class="px-6 py-3 rounded-full font-label text-sm font-semibold bg-surface-variant/40 text-on-surface-variant hover:bg-surface-variant/60 backdrop-blur-md transition-all duration-300">Mobile Apps</button>
+</div>
+</section>
+<!-- Project Gallery -->
+<section class="grid grid-cols-1 md:grid-cols-2 gap-12 mb-24">
+<!-- Project Card 1 -->
+<div class="group relative overflow-hidden rounded-xl bg-surface-container-high transition-all duration-500 hover:-translate-y-4 shadow-[0_20px_50px_rgba(0,0,0,0.3)]">
+<div class="aspect-[4/3] w-full overflow-hidden">
+<img alt="Project Image" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Modern dashboard interface with vibrant data visualizations on high-end glass hardware against a dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJYGnl4LkbO8zpjwhQ1e_1Zb2fDO1wVafUD0Zaq3vfrQBc2Ly5xyy9ZuiCYanEaK9QeZhpR9pSDGUQeqWbLQq__WmD1F028k6w8ewjcl0uA7zorpt0qB5FxEnQ-smA2vOlovzJKqcRIpoQ9_mRVQxcF5H407xU6IxRKSC7GU-a13dAffcwwe4uJrXYoBRIUrITBKzN1FBpndSIGtW5m3cIAcqRAn5s7ujcXG5zYqTTdreu2KbYGOgJyJW_lYsVAFIonNbtmLH11Q"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-highest via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-8 backdrop-blur-[2px]">
+<span class="text-primary font-label text-xs uppercase tracking-widest mb-2 font-bold">SaaS Products</span>
+<h3 class="text-3xl font-headline font-bold text-white mb-2">Vortex Analytics</h3>
+<p class="text-on-surface-variant text-sm max-w-xs">Real-time data engine for enterprise-level logistics tracking.</p>
+</div>
+</div>
+<!-- Project Card 2 -->
+<div class="group relative overflow-hidden rounded-xl bg-surface-container-high transition-all duration-500 hover:-translate-y-4 shadow-[0_20px_50px_rgba(0,0,0,0.3)] mt-12 md:mt-24">
+<div class="aspect-[4/5] w-full overflow-hidden">
+<img alt="Project Image" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Abstract 3D digital flow of glowing violet and indigo shapes representing AI neural network patterns" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5peKW_xJbe7aGA9B86kaREerFJIeKpSEFLs4U6NvdNA0hrxtXxlC0A3Zni6LptoWZwVVu__r_XrK_RRjmxcjDFy6rVBGeMrlV19cjFs9jlmIRB_yTGqJXfsLCnScrYwZLG6Pzzwgqrhr4pYZHb5D0kHZhDkMFToALxmZsvbOWncVvcC8FiGrldv3I0-LfMGgbjXYxWjWbu_tz3Ge5v7qKNoHEH3QIV5nhlu35vYVThrwkbtTV0bhpjLJIubOfQdTqP5D4GIOeSQ"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-highest via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-8 backdrop-blur-[2px]">
+<span class="text-primary font-label text-xs uppercase tracking-widest mb-2 font-bold">AI Automation</span>
+<h3 class="text-3xl font-headline font-bold text-white mb-2">Neural Flow</h3>
+<p class="text-on-surface-variant text-sm max-w-xs">Automating creative workflows with proprietary LLM models.</p>
+</div>
+</div>
+<!-- Project Card 3 -->
+<div class="group relative overflow-hidden rounded-xl bg-surface-container-high transition-all duration-500 hover:-translate-y-4 shadow-[0_20px_50px_rgba(0,0,0,0.3)]">
+<div class="aspect-[4/5] w-full overflow-hidden">
+<img alt="Project Image" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Elegant smartphone interface displaying a futuristic banking app with glowing neon accents and smooth frosted glass cards" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlCVAVaVJoKT0jTOJxW61aVHIqoGTtzxM9wEX54suP1mhtQ7qDbTA8QKzg8ecCvtSKEG6ejQI3Ah3A3UAq04If3Mc1lxwgr1G-Xw2Jv0Pp7WkAzJe9K34o8L0BoPSqdtvEMfg4xcK3M7_hfkYc85LDPEhTy3YtMi4fxd0C5yWhliEwquRqiui71R-I4iJS-5zL_HahHXaPT1fkiVfTnyWYZsFhKseyKBCvPgnOK-CIxyBDes5Ophecn-qFrIMsiLhPLECo5lv_Tg"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-highest via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-8 backdrop-blur-[2px]">
+<span class="text-primary font-label text-xs uppercase tracking-widest mb-2 font-bold">Mobile Apps</span>
+<h3 class="text-3xl font-headline font-bold text-white mb-2">NeoBank Pro</h3>
+<p class="text-on-surface-variant text-sm max-w-xs">Financial freedom through decentralized asset management.</p>
+</div>
+</div>
+<!-- Project Card 4 -->
+<div class="group relative overflow-hidden rounded-xl bg-surface-container-high transition-all duration-500 hover:-translate-y-4 shadow-[0_20px_50px_rgba(0,0,0,0.3)] mt-12 md:mt-[-4rem]">
+<div class="aspect-[4/3] w-full overflow-hidden">
+<img alt="Project Image" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Hyper-modern web layout with floating glass elements and neon purple lighting in a minimalist architectural space" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzTQlKwJ3C2_4mXGaaFkYmWUBha6ZH9h6VwYZ_kB3RGcvfUinGVseD2Im5UBShiNxVaHTlt_ZuR7dDiQ6WltgIzRgsJQ9cXz310xU_-ic6hYX7cd3ReMzreGDjeWWEeY8xR7lKNWyTycgiZry4Yus7J38utr1NBcJssceuf9Wg-4frjXYFbKZ65EoYwiDZLbwBousoL0HrpstypMoGR9owWjThknZMms2pUxVEl_RJCylrIScy3Yp60wuceTJr3Jl_xEnY247Yqw"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-highest via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-8 backdrop-blur-[2px]">
+<span class="text-primary font-label text-xs uppercase tracking-widest mb-2 font-bold">Web Design</span>
+<h3 class="text-3xl font-headline font-bold text-white mb-2">Lumina Portfolio</h3>
+<p class="text-on-surface-variant text-sm max-w-xs">High-end editorial experience for luxury architecture firms.</p>
+</div>
+</div>
+</section>
+<!-- Load More Section -->
+<section class="relative flex justify-center py-20 overflow-visible">
+<div class="absolute inset-0 nexus-glow -z-10 scale-150"></div>
+<button class="px-12 py-5 rounded-full bg-surface-container-highest/60 backdrop-blur-xl font-headline font-bold text-lg text-white border-b-2 border-primary/20 hover:border-primary/60 transition-all duration-300">
+                View All Projects
+            </button>
+</section>
+<!-- CTA Banner -->
+<section class="mt-40 rounded-[32px] overflow-hidden primary-gradient-bg p-1 lg:p-0">
+<div class="bg-surface-container-lowest/10 backdrop-blur-sm px-8 py-24 md:px-20 text-center flex flex-col items-center">
+<h2 class="font-headline text-4xl lg:text-6xl font-extrabold text-on-primary-container mb-8">
+                    Have a revolutionary idea?
+                </h2>
+<button class="px-10 py-5 bg-on-primary-container text-surface rounded-xl font-headline font-extrabold text-xl hover:scale-105 transition-transform duration-300 shadow-2xl">
+                    Start a Project
+                </button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full rounded-t-[32px] bg-[#091328] tonal-shift-from-surface-to-surface-container-low mt-20">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8 px-12 py-20 max-w-7xl mx-auto">
+<div class="space-y-6">
+<div class="text-xl font-bold text-white font-manrope">Nexus Digital</div>
+<p class="text-slate-500 text-sm leading-relaxed max-w-xs">
+                    Architecting the future of digital interactions through precision design and engineering.
+                </p>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-slate-500 hover:text-indigo-400 cursor-pointer">public</span>
+<span class="material-symbols-outlined text-slate-500 hover:text-indigo-400 cursor-pointer">share</span>
+<span class="material-symbols-outlined text-slate-500 hover:text-indigo-400 cursor-pointer">alternate_email</span>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-manrope uppercase tracking-[0.05em] text-xs font-semibold text-indigo-400">Navigation</h4>
+<a class="text-slate-500 hover:text-indigo-300 transition-all font-manrope uppercase tracking-[0.05em] text-xs font-semibold" href="#">Projects</a>
+<a class="text-slate-500 hover:text-indigo-300 transition-all font-manrope uppercase tracking-[0.05em] text-xs font-semibold" href="#">Services</a>
+<a class="text-slate-500 hover:text-indigo-300 transition-all font-manrope uppercase tracking-[0.05em] text-xs font-semibold" href="#">About</a>
+<a class="text-slate-500 hover:text-indigo-300 transition-all font-manrope uppercase tracking-[0.05em] text-xs font-semibold" href="#">Contact</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-manrope uppercase tracking-[0.05em] text-xs font-semibold text-indigo-400">Services</h4>
+<p class="text-slate-500 font-manrope uppercase tracking-[0.05em] text-xs font-semibold">UI/UX Design</p>
+<p class="text-slate-500 font-manrope uppercase tracking-[0.05em] text-xs font-semibold">Web Development</p>
+<p class="text-slate-500 font-manrope uppercase tracking-[0.05em] text-xs font-semibold">AI Integration</p>
+<p class="text-slate-500 font-manrope uppercase tracking-[0.05em] text-xs font-semibold">Brand Strategy</p>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-manrope uppercase tracking-[0.05em] text-xs font-semibold text-indigo-400">Legal</h4>
+<p class="text-slate-500 font-manrope uppercase tracking-[0.05em] text-xs font-semibold">Privacy Policy</p>
+<p class="text-slate-500 font-manrope uppercase tracking-[0.05em] text-xs font-semibold">Terms of Service</p>
+<p class="text-slate-500 font-manrope uppercase tracking-[0.05em] text-xs font-semibold">Cookie Policy</p>
+</div>
+</div>
+<div class="px-12 pb-12 max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center border-t border-white/5 pt-8">
+<p class="text-slate-500 font-manrope uppercase tracking-[0.05em] text-xs font-semibold">© 2024 Nexus Digital. All rights reserved.</p>
+<div class="flex items-center gap-2 mt-4 md:mt-0">
+<span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+<span class="text-slate-500 font-manrope uppercase tracking-[0.05em] text-[10px] font-semibold">Systems Operational</span>
+</div>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Nexus Digital | Vortex Analytics Case Study</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed-dim": "#8885ff",
+                        "on-secondary-container": "#e1d0ff",
+                        "error-dim": "#d73357",
+                        "secondary-container": "#6001d1",
+                        "on-tertiary": "#6c0f4d",
+                        "error": "#ff6e84",
+                        "surface-bright": "#1f2b49",
+                        "tertiary-container": "#fa88c8",
+                        "surface-container-high": "#141f38",
+                        "on-primary-container": "#14007e",
+                        "surface-dim": "#060e20",
+                        "surface-container-lowest": "#000000",
+                        "inverse-on-surface": "#4d556b",
+                        "surface-container": "#0f1930",
+                        "primary-container": "#9795ff",
+                        "on-error": "#490013",
+                        "background": "#060e20",
+                        "surface-container-highest": "#192540",
+                        "on-error-container": "#ffb2b9",
+                        "on-tertiary-container": "#5e0042",
+                        "tertiary-dim": "#eb7bba",
+                        "inverse-surface": "#faf8ff",
+                        "tertiary-fixed": "#fd8bca",
+                        "on-surface": "#dee5ff",
+                        "secondary": "#af88ff",
+                        "outline": "#6d758c",
+                        "on-background": "#dee5ff",
+                        "outline-variant": "#40485d",
+                        "on-surface-variant": "#a3aac4",
+                        "error-container": "#a70138",
+                        "on-primary-fixed-variant": "#1a0099",
+                        "surface": "#060e20",
+                        "tertiary": "#ff9dd1",
+                        "on-primary-fixed": "#000000",
+                        "surface-container-low": "#091328",
+                        "secondary-fixed-dim": "#d0b8ff",
+                        "primary-fixed": "#9795ff",
+                        "on-secondary-fixed": "#430097",
+                        "on-primary": "#1c00a0",
+                        "secondary-dim": "#8a4cfc",
+                        "on-tertiary-fixed-variant": "#6d104e",
+                        "primary-dim": "#645efb",
+                        "primary": "#a7a5ff",
+                        "inverse-primary": "#4e45e4",
+                        "on-secondary": "#2b0065",
+                        "secondary-fixed": "#dcc9ff",
+                        "surface-variant": "#192540",
+                        "on-tertiary-fixed": "#360024",
+                        "tertiary-fixed-dim": "#ee7ebc",
+                        "surface-tint": "#a7a5ff",
+                        "on-secondary-fixed-variant": "#6514d6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            background-color: #060e20;
+            color: #dee5ff;
+            font-family: 'Inter', sans-serif;
+        }
+        .display-lg {
+            font-family: 'Manrope', sans-serif;
+            font-size: 3.5rem;
+            line-height: 1.1;
+            letter-spacing: -0.02em;
+        }
+        .glass-panel {
+            background: rgba(25, 37, 64, 0.4);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+        }
+        .nexus-glow {
+            background: radial-gradient(circle at center, rgba(100, 94, 251, 0.15) 0%, transparent 70%);
+        }
+        .primary-gradient-text {
+            background: linear-gradient(135deg, #a7a5ff 0%, #af88ff 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .primary-gradient-bg {
+            background: linear-gradient(135deg, #a7a5ff 0%, #af88ff 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="bg-[#060e20]/60 backdrop-blur-md sticky top-0 w-full z-50 shadow-[0_8px_32px_0_rgba(79,70,229,0.06)]">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-7xl mx-auto">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-indigo-500 dark:text-indigo-400" data-icon="insights">insights</span>
+<span class="text-xl font-black text-white tracking-tighter">Nexus Digital</span>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-slate-400 font-medium hover:text-indigo-300 transition-all duration-300" href="#">Expertise</a>
+<a class="text-indigo-400 font-semibold border-b-2 border-indigo-500/50 pb-1 hover:text-indigo-300 transition-all duration-300" href="#">Case Studies</a>
+<a class="text-slate-400 font-medium hover:text-indigo-300 transition-all duration-300" href="#">About</a>
+<a class="text-slate-400 font-medium hover:text-indigo-300 transition-all duration-300" href="#">Contact</a>
+</nav>
+<div class="flex items-center">
+<span class="uppercase tracking-widest text-xs font-bold text-indigo-400">Work</span>
+</div>
+</div>
+</header>
+<main>
+<!-- Project Hero -->
+<section class="relative h-[795px] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Vortex Analytics Interface" class="w-full h-full object-cover" data-alt="Abstract cinematic view of high-tech data visualization screens in a dark room with deep navy and violet glowing accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJguVaPtg5rQweTcLQXdMrrrjYVGADZpUSGTQ5oEdOqSpA34fD3i4v6ONscNjEFk-ycFPkGKtibMXkqwR8pg3PW5TQ4Wc1qUQ4lzK1J4CP9ZNsMZEObkk69wolQI2vuKZwbVrVNGzotNcReGfV5MOIRUy1FhusAR8SJ8BrtJishzL4zmvGU7YdNKdvGn9-t52xEfWYGCaZNzrXCgvoUgLpGOaT9qkY0aoWeVy2V02Zqiw0Ln4_FGRKhciKL6M4pci2pJ0powdHsA"/>
+<div class="absolute inset-0 bg-[#060e20]/70"></div>
+</div>
+<div class="relative z-10 max-w-5xl px-8 text-center">
+<h1 class="display-lg font-extrabold text-white mb-6">Vortex Analytics: Reimagining Data Visualization</h1>
+<p class="text-xl text-on-surface-variant max-w-3xl mx-auto font-medium leading-relaxed">
+                    How we transformed a complex data platform into an intuitive, high-performance SaaS product.
+                </p>
+</div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-slate-500 opacity-50">
+<span class="text-[10px] uppercase tracking-[0.3em]">Scroll to Explore</span>
+<span class="material-symbols-outlined animate-bounce">expand_more</span>
+</div>
+</section>
+<!-- Project Overview -->
+<section class="max-w-7xl mx-auto px-8 py-32 grid grid-cols-1 lg:grid-cols-12 gap-16 relative">
+<div class="absolute -left-20 top-40 w-96 h-96 nexus-glow -z-10"></div>
+<div class="lg:col-span-7">
+<span class="text-xs font-bold text-indigo-400 uppercase tracking-widest mb-4 block">Overview</span>
+<h2 class="text-4xl font-bold text-white mb-8 font-headline">The Scope of Innovation</h2>
+<p class="text-lg text-on-surface-variant leading-relaxed mb-6">
+                    Vortex Analytics came to us with a powerful engine but a fragmented user experience. Their existing platform was built for engineers, leaving executive decision-makers struggling to find actionable insights.
+                </p>
+<p class="text-lg text-on-surface-variant leading-relaxed">
+                    Our mission was to unify their data silos into a singular, high-performance dashboard that provides instant clarity. We focused on reducing cognitive load through intelligent information architecture and a sleek, technical aesthetic that matches the sophistication of their underlying AI.
+                </p>
+</div>
+<div class="lg:col-span-5">
+<div class="glass-panel p-10 rounded-xl border border-white/5 shadow-2xl">
+<h3 class="text-xl font-bold text-white mb-8">Project Details</h3>
+<div class="space-y-8">
+<div>
+<span class="text-[10px] uppercase tracking-widest text-indigo-400 font-bold block mb-2">Role</span>
+<p class="text-lg text-on-surface font-medium">UI/UX + Development</p>
+</div>
+<div>
+<span class="text-[10px] uppercase tracking-widest text-indigo-400 font-bold block mb-2">Timeline</span>
+<p class="text-lg text-on-surface font-medium">4 Months</p>
+</div>
+<div>
+<span class="text-[10px] uppercase tracking-widest text-indigo-400 font-bold block mb-2">Industry</span>
+<p class="text-lg text-on-surface font-medium">SaaS</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Problem Section -->
+<section class="bg-surface-container-low py-32 overflow-hidden relative">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex flex-col md:flex-row gap-16 items-center">
+<div class="md:w-1/2">
+<span class="text-xs font-bold text-error uppercase tracking-widest mb-4 block">The Challenge</span>
+<h2 class="text-5xl font-bold text-white mb-8 font-headline leading-tight">Fragmented Ecosystems &amp; High Friction</h2>
+<p class="text-lg text-on-surface-variant leading-relaxed">
+                            Users were forced to navigate between four disparate modules to correlate simple data points. This fragmentation resulted in a 30% drop-off rate during onboarding and high support ticket volume for complex data queries. The system lacked a visual hierarchy, making critical alerts indistinguishable from routine logs.
+                        </p>
+</div>
+<div class="md:w-1/2 relative">
+<div class="rounded-xl overflow-hidden shadow-2xl scale-105 md:translate-x-12">
+<img alt="Data Overload" class="w-full grayscale opacity-60 mix-blend-screen" data-alt="Conceptual image of chaotic white digital noise and fragmented data lines against a deep black background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAI8kpMvtaOWOgKIIBV8d0rNN0iyFq_Ft1Lq68MjcxD9hd1k98mEkP8T8Cdf3NFe426FlFkWu1lcnkkBgH57JBqI5nRx-fp8SJyKbyVJAyRteC1-UX7YprHyiQvDydacpcXxpdC59hMEFg6OzZgamlB1ydF_DvK1xG97bo96zD3EuuV4JSYh-sOkVxIMO20pnzmCpWMkKqUsjdKCsikSz_W6Bex-TdUWEQh0-24Sy28V3edUi2dglweh-9fk02lfPTug_NgZ3NSog"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Solution Section -->
+<section class="max-w-7xl mx-auto px-8 py-32">
+<div class="text-center mb-20">
+<span class="text-xs font-bold text-primary uppercase tracking-widest mb-4 block">The Strategy</span>
+<h2 class="text-5xl font-bold text-white font-headline">A Unified Visual Language</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="bg-surface-container p-10 rounded-xl hover:bg-surface-container-highest transition-all duration-500 group">
+<div class="w-12 h-12 primary-gradient-bg rounded-lg flex items-center justify-center mb-8 shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined text-on-primary" data-icon="dashboard">dashboard</span>
+</div>
+<h4 class="text-xl font-bold text-white mb-4">Unified Dashboard</h4>
+<p class="text-on-surface-variant leading-relaxed">Consolidating four distinct modules into a seamless command center with customizable widget layouts.</p>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container p-10 rounded-xl hover:bg-surface-container-highest transition-all duration-500 group">
+<div class="w-12 h-12 primary-gradient-bg rounded-lg flex items-center justify-center mb-8 shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined text-on-primary" data-icon="psychology">psychology</span>
+</div>
+<h4 class="text-xl font-bold text-white mb-4">AI Insights</h4>
+<p class="text-on-surface-variant leading-relaxed">Implementing predictive modeling that highlights anomalies before they impact the bottom line.</p>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container p-10 rounded-xl hover:bg-surface-container-highest transition-all duration-500 group">
+<div class="w-12 h-12 primary-gradient-bg rounded-lg flex items-center justify-center mb-8 shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined text-on-primary" data-icon="sync_alt">sync_alt</span>
+</div>
+<h4 class="text-xl font-bold text-white mb-4">Real-time Sync</h4>
+<p class="text-on-surface-variant leading-relaxed">A low-latency infrastructure ensuring data propagates across the global fleet in under 40 milliseconds.</p>
+</div>
+</div>
+</section>
+<!-- Results Metrics -->
+<section class="max-w-7xl mx-auto px-8 mb-32">
+<div class="bg-surface-container-low rounded-xl p-16 flex flex-col md:flex-row justify-between items-center gap-12 border border-white/5 relative overflow-hidden">
+<div class="absolute inset-0 nexus-glow opacity-30"></div>
+<div class="text-center relative z-10">
+<span class="display-lg font-black primary-gradient-text block mb-2">+140%</span>
+<span class="text-xs uppercase tracking-widest font-bold text-slate-400">User Retention</span>
+</div>
+<div class="w-px h-16 bg-outline-variant hidden md:block"></div>
+<div class="text-center relative z-10">
+<span class="display-lg font-black primary-gradient-text block mb-2">40ms</span>
+<span class="text-xs uppercase tracking-widest font-bold text-slate-400">Latency</span>
+</div>
+<div class="w-px h-16 bg-outline-variant hidden md:block"></div>
+<div class="text-center relative z-10">
+<span class="display-lg font-black primary-gradient-text block mb-2">$2.4M</span>
+<span class="text-xs uppercase tracking-widest font-bold text-slate-400">ARR Growth</span>
+</div>
+</div>
+</section>
+<!-- Image Gallery -->
+<section class="max-w-7xl mx-auto px-8 py-32 overflow-visible">
+<div class="grid grid-cols-12 gap-8 items-start">
+<div class="col-span-12 lg:col-span-8 rounded-xl overflow-hidden glass-panel p-4 shadow-2xl -rotate-1 hover:rotate-0 transition-transform duration-700">
+<img alt="Main Dashboard Desktop View" class="rounded-lg w-full" data-alt="Wide shot of a professional desktop software interface showing complex dark themed data graphs, financial charts, and analytical widgets" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnMD5VPKAIRWGy5Sn7NES9W3z0cZ5FrwRuphCL2DJxgnINM7wxAKBLoDXH5vK9dgeTOWKrSjoDDAEwfnakgg5S1kS_MslM6tG-v5_GXGsE8bfNPzg_c82rqwWJrs4gv78qj5rB1ZPkN_XBFMHieMqOn7temGE6PJuLnna9vYNBBdQ7vNo7oB9VQnQuOKJ_K8rKbEnrtBArKPkmfYGwtZ4cKAJrqTd40DnsPYFbZ87iWOAoQVNet3LCVik0u_FvmT9StQkhVvHqVg"/>
+</div>
+<div class="col-span-12 lg:col-span-4 lg:mt-32 rounded-xl overflow-hidden glass-panel p-4 shadow-2xl rotate-2 hover:rotate-0 transition-transform duration-700">
+<img alt="Mobile App Interface" class="rounded-lg w-full" data-alt="Modern smartphone screen displaying a sleek mobile analytics application with vibrant indigo line charts and circular progress indicators" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNQla5f4Bjf5-x6J5kFMdgq3mxyU8AgDVEGkNRmnfyk4saZNlJ5gOIB_Gu6tqptcTnNr1TeApjfTFAzzeu0qoMPeSNDMW8Ghror7EXNGb_7dZvC939GyWhAmDNKf7wcNkK8Vt1YkkF9-HxhEf3uXHvI6nX4G2IZYW4yrO-VlOyL1Q6-8EMmMG-Xlee1zy5Vl3gJ00IhExm4Eha7O3UTHXUCLR0iAurE6CIvvFlV_iwAeyO6U8VOVqnGJMXp0euEZzQ4ZPvtYu_Fw"/>
+</div>
+<div class="hidden lg:block col-span-6 lg:col-start-4 -mt-20 rounded-xl overflow-hidden glass-panel p-4 shadow-2xl -rotate-2 hover:rotate-0 transition-transform duration-700">
+<img alt="Detailed UI View" class="rounded-lg w-full" data-alt="Close-up detail of a dark UI dashboard showing interactive data points and glowing hover states on a futuristic data table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1M60GDHirMRfRkdl8gowf2hcY5oTckatftCYQ83YIEbJuUva62s8cg4-sv_1Nw51dM_CctYEba1cPSXnyJyp_J0yoPWW9wkfhh_XXB4UCYpB63OMyE4s2NcGMWlmv-RtBrJRa34gG5MDQCoNZ95bYNW-eU-Cz8Dv3bU14mIQChfQ5GP-m_r42GwB4JpnNYuLTCLEBMWxhmfmpFJ1lE4dnWmYKk0CgreVFwmn30BC4xoQx5vFTMFnJTjwx-odTT91fx_PSqjW10A"/>
+</div>
+</div>
+</section>
+<!-- Next Project Navigation -->
+<section class="py-32 bg-surface-container-low mt-32 text-center">
+<div class="max-w-3xl mx-auto px-8">
+<span class="text-xs font-bold text-slate-500 uppercase tracking-widest mb-6 block">Up Next</span>
+<div class="group cursor-pointer">
+<div class="relative w-48 h-48 mx-auto mb-8 rounded-xl overflow-hidden">
+<img alt="Aether AI Preview" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Abstract glowing neural network of white light particles against a dark blue background representing advanced artificial intelligence" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNVTEzPIp6GSi33TNEg1oEo0yhnFL8oexvSiB8-RgAAnph6CX_yPNwOgKWD-cQDXpptpbHTHkKPu2FKwQKOyiptAVORpjOYW6QuybOvV3oBj_iA9kHoL7cTAdUe6p2ba2_9a2za151oT0tampkFDo2tuuNPN65c9eeARG2obZJ8ujUANJboQrWpNmisJJxJYFRqLnaMyUdLBku33Y_iNS2MCnFQ3fjzZvpn5k8r_TU2oGL4y-bnpjmF1MT8TKC-Bvgqy_mIVQs8w"/>
+<div class="absolute inset-0 bg-primary/20 group-hover:bg-transparent transition-colors"></div>
+</div>
+<h2 class="text-6xl font-black text-white mb-8 font-headline group-hover:primary-gradient-text transition-all duration-300">Aether AI</h2>
+<a class="inline-flex items-center gap-4 text-indigo-400 font-bold text-lg hover:gap-6 transition-all duration-300" href="#">
+                        View Study 
+                        <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#091328] dark:bg-[#091328] rounded-t-[16px]">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-12 py-16 mt-20 max-w-7xl mx-auto">
+<div class="mb-10 md:mb-0">
+<span class="text-lg font-bold text-white block mb-2">Nexus Digital</span>
+<p class="text-slate-500 text-base font-body max-w-xs">Building the next generation of digital experiences through data and design.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-12 text-sm">
+<div class="flex flex-col gap-4">
+<span class="text-xs uppercase text-indigo-400 font-bold tracking-widest mb-2">Platform</span>
+<a class="text-slate-500 hover:text-indigo-200 transition-colors" href="#">Expertise</a>
+<a class="text-indigo-400 font-bold" href="#">Case Studies</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="text-xs uppercase text-indigo-400 font-bold tracking-widest mb-2">Company</span>
+<a class="text-slate-500 hover:text-indigo-200 transition-colors" href="#">About</a>
+<a class="text-slate-500 hover:text-indigo-200 transition-colors" href="#">Careers</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="text-xs uppercase text-indigo-400 font-bold tracking-widest mb-2">Social</span>
+<a class="text-slate-500 hover:text-indigo-200 transition-colors" href="#">Twitter</a>
+<a class="text-slate-500 hover:text-indigo-200 transition-colors" href="#">LinkedIn</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="text-xs uppercase text-indigo-400 font-bold tracking-widest mb-2">Support</span>
+<a class="text-slate-500 hover:text-indigo-200 transition-colors" href="#">Contact</a>
+<a class="text-slate-500 hover:text-indigo-200 transition-colors" href="#">Privacy</a>
+</div>
+</div>
+</div>
+<div class="w-full text-center py-10 border-t border-white/5">
+<p class="text-xs uppercase text-slate-500 font-body">© 2024 Nexus Digital. All rights reserved.</p>
+</div>
+</footer>
+</body></html>
